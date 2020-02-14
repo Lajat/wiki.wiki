@@ -15,7 +15,6 @@ Ans- State are used to store the data your current page needs in your controller
      iv.)your top level component
      v.)have better performance
      vi.)use this to pass data to child components
-
      State
       i.)should be managed in your view-controller
       ii.)your top level component
