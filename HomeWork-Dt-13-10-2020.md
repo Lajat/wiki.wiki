@@ -4,7 +4,7 @@ Ans- CSS Modules are CSS files in which all class names and animation names are 
      We use CSS Modules to avoid classes with same names.The class names it generates are unique and localized to its component for us, so we’ll never need to think about what to name our classes ever again.
 
 Q2. Difference between stateful and stateless component?
-Ans- 
+Ans- Stateful components are keeping track of changing data, while stateless components print out what is given to them via props, or they always render the same thing. Notice the stateless component is written as a function.
 
 Q3. Difference between props and state?
 Ans- State are used to store the data your current page needs in your controller-view.
